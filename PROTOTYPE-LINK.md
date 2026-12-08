@@ -1,0 +1,1 @@
+https://www.figma.com/proto/83gBW1ouQuLv5sSjez7SRL/NUST-Health-Desk?node-id=0-1&p=f&t=FJqK9uEIBqvrEpva-0&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=31%3A3&fuid=1710723891613700801
