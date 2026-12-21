@@ -1,0 +1,320 @@
+appointment_id,student_id,student_name,cms_id,department,hostel_type,doctor_id,doctor_name,speciality,duty_days,date,day,time,reason,booked_on,lead_days,status
+a1,s1,Hamza Tariq,512301,SEECS,Internal,d1,Dr. Ayesha Farooq,General Doctor,Mon-Fri,2026-12-07,Mon,9:00 AM,Fever,2026-12-04,3,Completed
+a2,s2,Toufeeq Khan,512302,SEECS,Internal,d3,Dr. Sadia Rehman,Women's Doctor,"Mon, Thu",2026-12-07,Mon,10:30 AM,Normal checkup,2026-12-07,0,Completed
+a3,s3,Usman Ghani,512303,SMME,Internal,d10,Dr. Omer Siddiqui,Bone Doctor,"Mon, Wed",2026-12-07,Mon,11:00 AM,Twisted ankle,2026-12-04,3,Completed
+a4,s4,Fatima Noor,512304,NBS,Internal,d1,Dr. Ayesha Farooq,General Doctor,Mon-Fri,2026-12-08,Tue,9:30 AM,Sore throat,2026-12-05,3,Completed
+a5,s5,Bilal Ahmed,512305,SCEE,Internal,d4,Dr. Kamran Butt,Dentist,"Tue, Thu",2026-12-08,Tue,12:00 PM,Tooth ache,2026-12-07,1,Cancelled
+a6,s6,Hira Saleem,512306,SADA,External,d5,Dr. Nida Aslam,Skin Doctor,"Tue, Fri",2026-12-08,Tue,2:00 PM,Skin rash,2026-12-08,0,Completed
+a7,s7,Zain Abbas,512307,SNS,External,d2,Dr. Imran Shah,General Doctor,"Mon, Wed, Fri",2026-12-09,Wed,9:00 AM,Headache,2026-12-09,0,Completed
+a8,s8,Maryam Javed,512308,S3H,External,d6,Dr. Faisal Mehmood,Counsellor,Mon-Thu,2026-12-09,Wed,11:30 AM,Exam stress,2026-12-08,1,Completed
+a9,s9,Danish Iqbal,512309,SEECS,Internal,d1,Dr. Ayesha Farooq,General Doctor,Mon-Fri,2026-12-09,Wed,3:00 PM,Cough,2026-12-08,1,Cancelled
+a10,s10,Sana Malik,512310,NBS,Internal,d7,Dr. Rabia Anwar,Diet Expert,"Wed, Thu",2026-12-10,Thu,10:00 AM,Diet help,2026-12-10,0,Booked
+a11,s1,Hamza Tariq,512301,SEECS,Internal,d8,Dr. Tahir Hussain,Eye Doctor,Thu,2026-12-10,Thu,12:30 PM,Eyes hurting,2026-12-09,1,Booked
+a12,s3,Usman Ghani,512303,SMME,Internal,d9,Dr. Hina Yousaf,General Doctor,"Tue, Fri",2026-12-11,Fri,9:30 AM,Fever,2026-12-11,0,Booked
+a13,s2,Toufeeq Khan,512302,SEECS,Internal,d1,Dr. Ayesha Farooq,General Doctor,Mon-Fri,2026-12-11,Fri,11:00 AM,Flu,2026-12-10,1,Booked
+a14,s47,Laiba Chaudhry,512347,SEECS,External,d1,Dr. Ayesha Farooq,General Doctor,Mon-Fri,2026-11-09,Mon,11:30 AM,Fever,2026-11-08,1,Completed
+a15,s56,Iqra Hussain,512356,SADA,External,d2,Dr. Imran Shah,General Doctor,"Mon, Wed, Fri",2026-11-09,Mon,2:00 PM,Headache,2026-11-08,1,Completed
+a16,s38,Hafsa Mirza,512338,SEECS,Internal,d1,Dr. Ayesha Farooq,General Doctor,Mon-Fri,2026-11-09,Mon,10:30 AM,Fever,2026-11-09,0,Completed
+a17,s7,Zain Abbas,512307,SNS,External,d1,Dr. Ayesha Farooq,General Doctor,Mon-Fri,2026-11-09,Mon,2:30 PM,Normal checkup,2026-11-04,5,Completed
+a18,s47,Laiba Chaudhry,512347,SEECS,External,d6,Dr. Faisal Mehmood,Counsellor,Mon-Thu,2026-11-09,Mon,1:30 PM,Anxiety,2026-11-05,4,Cancelled
+a19,s56,Iqra Hussain,512356,SADA,External,d2,Dr. Imran Shah,General Doctor,"Mon, Wed, Fri",2026-11-09,Mon,11:30 AM,Normal checkup,2026-11-08,1,Completed
+a20,s32,Saad Zaidi,512332,SCEE,Internal,d1,Dr. Ayesha Farooq,General Doctor,Mon-Fri,2026-11-09,Mon,9:30 AM,Headache,2026-11-08,1,Completed
+a21,s22,Waleed Zaidi,512322,SEECS,Internal,d2,Dr. Imran Shah,General Doctor,"Mon, Wed, Fri",2026-11-09,Mon,10:30 AM,Headache,2026-11-06,3,Completed
+a22,s47,Laiba Chaudhry,512347,SEECS,External,d5,Dr. Nida Aslam,Skin Doctor,"Tue, Fri",2026-11-10,Tue,2:00 PM,Skin rash,2026-11-06,4,Completed
+a23,s52,Faizan Chaudhry,512352,SNS,Internal,d6,Dr. Faisal Mehmood,Counsellor,Mon-Thu,2026-11-10,Tue,10:30 AM,Exam stress,2026-11-07,3,Completed
+a24,s7,Zain Abbas,512307,SNS,External,d1,Dr. Ayesha Farooq,General Doctor,Mon-Fri,2026-11-10,Tue,12:00 PM,Cough,2026-11-07,3,Cancelled
+a25,s60,Mahnoor Sheikh,512360,S3H,Internal,d9,Dr. Hina Yousaf,General Doctor,"Tue, Fri",2026-11-10,Tue,9:30 AM,Cough,2026-11-08,2,Completed
+a26,s16,Shahzaib Qureshi,512316,SMME,Internal,d9,Dr. Hina Yousaf,General Doctor,"Tue, Fri",2026-11-10,Tue,3:00 PM,Normal checkup,2026-11-08,2,Cancelled
+a27,s40,Hafsa Baig,512340,SCEE,Internal,d6,Dr. Faisal Mehmood,Counsellor,Mon-Thu,2026-11-10,Tue,9:30 AM,Exam stress,2026-11-08,2,Completed
+a28,s33,Hassan Qureshi,512333,SEECS,Internal,d9,Dr. Hina Yousaf,General Doctor,"Tue, Fri",2026-11-10,Tue,1:30 PM,Flu,2026-11-08,2,Completed
+a29,s6,Hira Saleem,512306,SADA,External,d1,Dr. Ayesha Farooq,General Doctor,Mon-Fri,2026-11-10,Tue,9:30 AM,Headache,2026-11-09,1,Completed
+a30,s23,Daniyal Baig,512323,NBS,Internal,d9,Dr. Hina Yousaf,General Doctor,"Tue, Fri",2026-11-10,Tue,10:00 AM,Flu,2026-11-09,1,Completed
+a31,s28,Omar Butt,512328,SADA,Internal,d1,Dr. Ayesha Farooq,General Doctor,Mon-Fri,2026-11-10,Tue,2:30 PM,Normal checkup,2026-11-07,3,Completed
+a32,s50,Haris Baig,512350,SNS,External,d4,Dr. Kamran Butt,Dentist,"Tue, Thu",2026-11-10,Tue,3:30 PM,Tooth ache,2026-11-04,6,Cancelled
+a33,s8,Maryam Javed,512308,S3H,External,d9,Dr. Hina Yousaf,General Doctor,"Tue, Fri",2026-11-10,Tue,12:00 PM,Headache,2026-11-07,3,Cancelled
+a34,s21,Haris Raza,512321,SEECS,External,d4,Dr. Kamran Butt,Dentist,"Tue, Thu",2026-11-10,Tue,1:30 PM,Dental cleaning,2026-11-08,2,Completed
+a35,s58,Iqra Baig,512358,SEECS,External,d1,Dr. Ayesha Farooq,General Doctor,Mon-Fri,2026-11-10,Tue,3:30 PM,Flu,2026-11-06,4,Cancelled
+a36,s47,Laiba Chaudhry,512347,SEECS,External,d9,Dr. Hina Yousaf,General Doctor,"Tue, Fri",2026-11-10,Tue,12:30 PM,Cough,2026-11-10,0,Completed
+a37,s11,Ayesha Abbasi,512311,S3H,External,d1,Dr. Ayesha Farooq,General Doctor,Mon-Fri,2026-11-10,Tue,10:00 AM,Normal checkup,2026-11-09,1,Completed
+a38,s43,Hafsa Malik,512343,SEECS,Internal,d1,Dr. Ayesha Farooq,General Doctor,Mon-Fri,2026-11-11,Wed,9:00 AM,Normal checkup,2026-11-07,4,Cancelled
+a39,s56,Iqra Hussain,512356,SADA,External,d7,Dr. Rabia Anwar,Diet Expert,"Wed, Thu",2026-11-11,Wed,9:00 AM,Diet help,2026-11-05,6,Completed
+a40,s2,Toufeeq Khan,512302,SEECS,Internal,d6,Dr. Faisal Mehmood,Counsellor,Mon-Thu,2026-11-11,Wed,1:30 PM,Sleep problems,2026-11-11,0,Completed
+a41,s56,Iqra Hussain,512356,SADA,External,d6,Dr. Faisal Mehmood,Counsellor,Mon-Thu,2026-11-11,Wed,12:00 PM,Exam stress,2026-11-11,0,Completed
+a42,s47,Laiba Chaudhry,512347,SEECS,External,d1,Dr. Ayesha Farooq,General Doctor,Mon-Fri,2026-11-11,Wed,10:00 AM,Headache,2026-11-09,2,Cancelled
+a43,s58,Iqra Baig,512358,SEECS,External,d2,Dr. Imran Shah,General Doctor,"Mon, Wed, Fri",2026-11-11,Wed,9:00 AM,Stomach pain,2026-11-08,3,Cancelled
+a44,s46,Shahzaib Chaudhry,512346,SADA,Internal,d2,Dr. Imran Shah,General Doctor,"Mon, Wed, Fri",2026-11-11,Wed,1:30 PM,Stomach pain,2026-11-11,0,Completed
+a45,s47,Laiba Chaudhry,512347,SEECS,External,d1,Dr. Ayesha Farooq,General Doctor,Mon-Fri,2026-11-11,Wed,11:30 AM,Flu,2026-11-08,3,Completed
+a46,s10,Sana Malik,512310,NBS,Internal,d2,Dr. Imran Shah,General Doctor,"Mon, Wed, Fri",2026-11-11,Wed,9:30 AM,Stomach pain,2026-11-10,1,Completed
+a47,s28,Omar Butt,512328,SADA,Internal,d2,Dr. Imran Shah,General Doctor,"Mon, Wed, Fri",2026-11-11,Wed,12:00 PM,Cough,2026-11-10,1,Completed
+a48,s2,Toufeeq Khan,512302,SEECS,Internal,d2,Dr. Imran Shah,General Doctor,"Mon, Wed, Fri",2026-11-11,Wed,10:30 AM,Sore throat,2026-11-09,2,Completed
+a49,s28,Omar Butt,512328,SADA,Internal,d6,Dr. Faisal Mehmood,Counsellor,Mon-Thu,2026-11-11,Wed,11:30 AM,Sleep problems,2026-11-09,2,Completed
+a50,s58,Iqra Baig,512358,SEECS,External,d2,Dr. Imran Shah,General Doctor,"Mon, Wed, Fri",2026-11-11,Wed,1:00 PM,Fever,2026-11-09,2,Completed
+a51,s56,Iqra Hussain,512356,SADA,External,d6,Dr. Faisal Mehmood,Counsellor,Mon-Thu,2026-11-11,Wed,10:30 AM,Anxiety,2026-11-09,2,Cancelled
+a52,s2,Toufeeq Khan,512302,SEECS,Internal,d1,Dr. Ayesha Farooq,General Doctor,Mon-Fri,2026-11-11,Wed,2:00 PM,Fever,2026-11-10,1,Completed
+a53,s2,Toufeeq Khan,512302,SEECS,Internal,d1,Dr. Ayesha Farooq,General Doctor,Mon-Fri,2026-11-11,Wed,1:00 PM,Cough,2026-11-07,4,Completed
+a54,s60,Mahnoor Sheikh,512360,S3H,Internal,d1,Dr. Ayesha Farooq,General Doctor,Mon-Fri,2026-11-11,Wed,10:30 AM,Fever,2026-11-07,4,Completed
+a55,s1,Hamza Tariq,512301,SEECS,Internal,d3,Dr. Sadia Rehman,Women's Doctor,"Mon, Thu",2026-11-12,Thu,12:00 PM,Normal checkup,2026-11-11,1,Completed
+a56,s56,Iqra Hussain,512356,SADA,External,d1,Dr. Ayesha Farooq,General Doctor,Mon-Fri,2026-11-12,Thu,9:30 AM,Stomach pain,2026-11-10,2,Completed
+a57,s28,Omar Butt,512328,SADA,Internal,d8,Dr. Tahir Hussain,Eye Doctor,Thu,2026-11-12,Thu,9:30 AM,Blurry vision,2026-11-11,1,Cancelled
+a58,s31,Arslan Abbasi,512331,SCEE,External,d6,Dr. Faisal Mehmood,Counsellor,Mon-Thu,2026-11-12,Thu,11:00 AM,Anxiety,2026-11-11,1,Completed
+a59,s21,Haris Raza,512321,SEECS,External,d1,Dr. Ayesha Farooq,General Doctor,Mon-Fri,2026-11-12,Thu,10:00 AM,Cough,2026-11-10,2,Completed
+a60,s16,Shahzaib Qureshi,512316,SMME,Internal,d3,Dr. Sadia Rehman,Women's Doctor,"Mon, Thu",2026-11-12,Thu,9:30 AM,Normal checkup,2026-11-09,3,Completed
+a61,s2,Toufeeq Khan,512302,SEECS,Internal,d4,Dr. Kamran Butt,Dentist,"Tue, Thu",2026-11-12,Thu,1:00 PM,Dental cleaning,2026-11-11,1,Completed
+a62,s32,Saad Zaidi,512332,SCEE,Internal,d1,Dr. Ayesha Farooq,General Doctor,Mon-Fri,2026-11-12,Thu,2:00 PM,Headache,2026-11-08,4,Completed
+a63,s56,Iqra Hussain,512356,SADA,External,d7,Dr. Rabia Anwar,Diet Expert,"Wed, Thu",2026-11-12,Thu,11:30 AM,Diet help,2026-11-11,1,Completed
+a64,s26,Mehwish Sheikh,512326,SEECS,Internal,d4,Dr. Kamran Butt,Dentist,"Tue, Thu",2026-11-12,Thu,9:30 AM,Dental cleaning,2026-11-07,5,Completed
+a65,s14,Ayesha Qureshi,512314,NBS,Internal,d1,Dr. Ayesha Farooq,General Doctor,Mon-Fri,2026-11-12,Thu,10:30 AM,Cough,2026-11-06,6,Completed
+a66,s46,Shahzaib Chaudhry,512346,SADA,Internal,d1,Dr. Ayesha Farooq,General Doctor,Mon-Fri,2026-11-12,Thu,12:30 PM,Fever,2026-11-05,7,Completed
+a67,s58,Iqra Baig,512358,SEECS,External,d3,Dr. Sadia Rehman,Women's Doctor,"Mon, Thu",2026-11-12,Thu,1:00 PM,Normal checkup,2026-11-06,6,Completed
+a68,s51,Hassan Abbasi,512351,SNS,External,d7,Dr. Rabia Anwar,Diet Expert,"Wed, Thu",2026-11-12,Thu,9:30 AM,Diet help,2026-11-10,2,Completed
+a69,s33,Hassan Qureshi,512333,SEECS,Internal,d1,Dr. Ayesha Farooq,General Doctor,Mon-Fri,2026-11-13,Fri,1:30 PM,Normal checkup,2026-11-06,7,Completed
+a70,s53,Ayesha Chaudhry,512353,SEECS,External,d9,Dr. Hina Yousaf,General Doctor,"Tue, Fri",2026-11-13,Fri,11:00 AM,Flu,2026-11-11,2,Completed
+a71,s2,Toufeeq Khan,512302,SEECS,Internal,d9,Dr. Hina Yousaf,General Doctor,"Tue, Fri",2026-11-13,Fri,1:30 PM,Fever,2026-11-12,1,Completed
+a72,s48,Zara Raza,512348,SMME,Internal,d1,Dr. Ayesha Farooq,General Doctor,Mon-Fri,2026-11-13,Fri,12:30 PM,Flu,2026-11-08,5,Completed
+a73,s15,Anum Abbasi,512315,SEECS,Internal,d9,Dr. Hina Yousaf,General Doctor,"Tue, Fri",2026-11-13,Fri,9:00 AM,Normal checkup,2026-11-11,2,Completed
+a74,s47,Laiba Chaudhry,512347,SEECS,External,d1,Dr. Ayesha Farooq,General Doctor,Mon-Fri,2026-11-13,Fri,11:30 AM,Headache,2026-11-12,1,Completed
+a75,s56,Iqra Hussain,512356,SADA,External,d5,Dr. Nida Aslam,Skin Doctor,"Tue, Fri",2026-11-13,Fri,10:00 AM,Skin rash,2026-11-12,1,Completed
+a76,s14,Ayesha Qureshi,512314,NBS,Internal,d1,Dr. Ayesha Farooq,General Doctor,Mon-Fri,2026-11-13,Fri,2:00 PM,Flu,2026-11-12,1,Completed
+a77,s21,Haris Raza,512321,SEECS,External,d9,Dr. Hina Yousaf,General Doctor,"Tue, Fri",2026-11-13,Fri,3:30 PM,Fever,2026-11-12,1,Cancelled
+a78,s33,Hassan Qureshi,512333,SEECS,Internal,d2,Dr. Imran Shah,General Doctor,"Mon, Wed, Fri",2026-11-16,Mon,2:30 PM,Sore throat,2026-11-15,1,Cancelled
+a79,s29,Laiba Khan,512329,SNS,Internal,d1,Dr. Ayesha Farooq,General Doctor,Mon-Fri,2026-11-16,Mon,9:00 AM,Fever,2026-11-13,3,Completed
+a80,s53,Ayesha Chaudhry,512353,SEECS,External,d2,Dr. Imran Shah,General Doctor,"Mon, Wed, Fri",2026-11-16,Mon,3:00 PM,Headache,2026-11-15,1,Completed
+a81,s58,Iqra Baig,512358,SEECS,External,d1,Dr. Ayesha Farooq,General Doctor,Mon-Fri,2026-11-16,Mon,10:30 AM,Headache,2026-11-14,2,Completed
+a82,s21,Haris Raza,512321,SEECS,External,d2,Dr. Imran Shah,General Doctor,"Mon, Wed, Fri",2026-11-16,Mon,12:00 PM,Normal checkup,2026-11-15,1,Cancelled
+a83,s40,Hafsa Baig,512340,SCEE,Internal,d6,Dr. Faisal Mehmood,Counsellor,Mon-Thu,2026-11-16,Mon,10:30 AM,Exam stress,2026-11-12,4,Completed
+a84,s60,Mahnoor Sheikh,512360,S3H,Internal,d2,Dr. Imran Shah,General Doctor,"Mon, Wed, Fri",2026-11-16,Mon,11:00 AM,Flu,2026-11-12,4,Completed
+a85,s40,Hafsa Baig,512340,SCEE,Internal,d6,Dr. Faisal Mehmood,Counsellor,Mon-Thu,2026-11-16,Mon,10:00 AM,Anxiety,2026-11-16,0,Completed
+a86,s28,Omar Butt,512328,SADA,Internal,d10,Dr. Omer Siddiqui,Bone Doctor,"Mon, Wed",2026-11-16,Mon,11:30 AM,Twisted ankle,2026-11-10,6,Cancelled
+a87,s2,Toufeeq Khan,512302,SEECS,Internal,d1,Dr. Ayesha Farooq,General Doctor,Mon-Fri,2026-11-16,Mon,10:00 AM,Fever,2026-11-14,2,Completed
+a88,s47,Laiba Chaudhry,512347,SEECS,External,d2,Dr. Imran Shah,General Doctor,"Mon, Wed, Fri",2026-11-16,Mon,9:00 AM,Headache,2026-11-15,1,Completed
+a89,s34,Omar Sheikh,512334,SMME,External,d6,Dr. Faisal Mehmood,Counsellor,Mon-Thu,2026-11-16,Mon,9:00 AM,Exam stress,2026-11-14,2,Completed
+a90,s56,Iqra Hussain,512356,SADA,External,d2,Dr. Imran Shah,General Doctor,"Mon, Wed, Fri",2026-11-16,Mon,1:30 PM,Headache,2026-11-15,1,Completed
+a91,s15,Anum Abbasi,512315,SEECS,Internal,d2,Dr. Imran Shah,General Doctor,"Mon, Wed, Fri",2026-11-16,Mon,12:30 PM,Cough,2026-11-15,1,Completed
+a92,s48,Zara Raza,512348,SMME,Internal,d1,Dr. Ayesha Farooq,General Doctor,Mon-Fri,2026-11-16,Mon,11:00 AM,Cough,2026-11-16,0,Completed
+a93,s14,Ayesha Qureshi,512314,NBS,Internal,d10,Dr. Omer Siddiqui,Bone Doctor,"Mon, Wed",2026-11-16,Mon,9:00 AM,Twisted ankle,2026-11-16,0,Completed
+a94,s1,Hamza Tariq,512301,SEECS,Internal,d2,Dr. Imran Shah,General Doctor,"Mon, Wed, Fri",2026-11-16,Mon,2:00 PM,Cough,2026-11-14,2,Cancelled
+a95,s16,Shahzaib Qureshi,512316,SMME,Internal,d6,Dr. Faisal Mehmood,Counsellor,Mon-Thu,2026-11-16,Mon,2:00 PM,Anxiety,2026-11-11,5,Completed
+a96,s23,Daniyal Baig,512323,NBS,Internal,d2,Dr. Imran Shah,General Doctor,"Mon, Wed, Fri",2026-11-16,Mon,3:30 PM,Normal checkup,2026-11-15,1,Completed
+a97,s3,Usman Ghani,512303,SMME,Internal,d4,Dr. Kamran Butt,Dentist,"Tue, Thu",2026-11-17,Tue,10:30 AM,Dental cleaning,2026-11-17,0,Completed
+a98,s50,Haris Baig,512350,SNS,External,d1,Dr. Ayesha Farooq,General Doctor,Mon-Fri,2026-11-17,Tue,9:30 AM,Normal checkup,2026-11-14,3,Completed
+a99,s8,Maryam Javed,512308,S3H,External,d9,Dr. Hina Yousaf,General Doctor,"Tue, Fri",2026-11-17,Tue,12:00 PM,Flu,2026-11-17,0,Completed
+a100,s60,Mahnoor Sheikh,512360,S3H,Internal,d1,Dr. Ayesha Farooq,General Doctor,Mon-Fri,2026-11-17,Tue,11:30 AM,Cough,2026-11-17,0,Completed
+a101,s58,Iqra Baig,512358,SEECS,External,d5,Dr. Nida Aslam,Skin Doctor,"Tue, Fri",2026-11-17,Tue,9:30 AM,Skin rash,2026-11-12,5,Completed
+a102,s2,Toufeeq Khan,512302,SEECS,Internal,d6,Dr. Faisal Mehmood,Counsellor,Mon-Thu,2026-11-17,Tue,10:00 AM,Sleep problems,2026-11-16,1,Completed
+a103,s42,Kashif Mirza,512342,SMME,Internal,d9,Dr. Hina Yousaf,General Doctor,"Tue, Fri",2026-11-17,Tue,9:00 AM,Flu,2026-11-16,1,Completed
+a104,s39,Ayesha Hussain,512339,SEECS,Internal,d1,Dr. Ayesha Farooq,General Doctor,Mon-Fri,2026-11-17,Tue,12:00 PM,Headache,2026-11-14,3,Completed
+a105,s60,Mahnoor Sheikh,512360,S3H,Internal,d5,Dr. Nida Aslam,Skin Doctor,"Tue, Fri",2026-11-17,Tue,1:00 PM,Skin rash,2026-11-16,1,Completed
+a106,s37,Arslan Sheikh,512337,SMME,External,d1,Dr. Ayesha Farooq,General Doctor,Mon-Fri,2026-11-17,Tue,1:30 PM,Sore throat,2026-11-17,0,Completed
+a107,s11,Ayesha Abbasi,512311,S3H,External,d4,Dr. Kamran Butt,Dentist,"Tue, Thu",2026-11-17,Tue,12:30 PM,Tooth ache,2026-11-11,6,Cancelled
+a108,s58,Iqra Baig,512358,SEECS,External,d1,Dr. Ayesha Farooq,General Doctor,Mon-Fri,2026-11-17,Tue,2:00 PM,Cough,2026-11-15,2,Completed
+a109,s36,Iqra Chaudhry,512336,S3H,Internal,d9,Dr. Hina Yousaf,General Doctor,"Tue, Fri",2026-11-17,Tue,10:30 AM,Cough,2026-11-14,3,Completed
+a110,s7,Zain Abbas,512307,SNS,External,d9,Dr. Hina Yousaf,General Doctor,"Tue, Fri",2026-11-17,Tue,11:30 AM,Normal checkup,2026-11-12,5,Completed
+a111,s53,Ayesha Chaudhry,512353,SEECS,External,d1,Dr. Ayesha Farooq,General Doctor,Mon-Fri,2026-11-17,Tue,10:00 AM,Stomach pain,2026-11-17,0,Completed
+a112,s58,Iqra Baig,512358,SEECS,External,d4,Dr. Kamran Butt,Dentist,"Tue, Thu",2026-11-17,Tue,1:00 PM,Dental cleaning,2026-11-16,1,Completed
+a113,s43,Hafsa Malik,512343,SEECS,Internal,d5,Dr. Nida Aslam,Skin Doctor,"Tue, Fri",2026-11-17,Tue,11:00 AM,Skin rash,2026-11-11,6,Completed
+a114,s14,Ayesha Qureshi,512314,NBS,Internal,d2,Dr. Imran Shah,General Doctor,"Mon, Wed, Fri",2026-11-18,Wed,9:30 AM,Sore throat,2026-11-17,1,Completed
+a115,s53,Ayesha Chaudhry,512353,SEECS,External,d1,Dr. Ayesha Farooq,General Doctor,Mon-Fri,2026-11-18,Wed,9:30 AM,Flu,2026-11-13,5,Completed
+a116,s38,Hafsa Mirza,512338,SEECS,Internal,d1,Dr. Ayesha Farooq,General Doctor,Mon-Fri,2026-11-18,Wed,10:00 AM,Fever,2026-11-17,1,Completed
+a117,s47,Laiba Chaudhry,512347,SEECS,External,d2,Dr. Imran Shah,General Doctor,"Mon, Wed, Fri",2026-11-18,Wed,3:00 PM,Headache,2026-11-16,2,Cancelled
+a118,s53,Ayesha Chaudhry,512353,SEECS,External,d1,Dr. Ayesha Farooq,General Doctor,Mon-Fri,2026-11-18,Wed,10:30 AM,Sore throat,2026-11-13,5,Completed
+a119,s3,Usman Ghani,512303,SMME,Internal,d10,Dr. Omer Siddiqui,Bone Doctor,"Mon, Wed",2026-11-18,Wed,3:00 PM,Back pain,2026-11-18,0,Completed
+a120,s14,Ayesha Qureshi,512314,NBS,Internal,d2,Dr. Imran Shah,General Doctor,"Mon, Wed, Fri",2026-11-18,Wed,11:30 AM,Fever,2026-11-18,0,Completed
+a121,s21,Haris Raza,512321,SEECS,External,d2,Dr. Imran Shah,General Doctor,"Mon, Wed, Fri",2026-11-18,Wed,1:00 PM,Cough,2026-11-17,1,Completed
+a122,s14,Ayesha Qureshi,512314,NBS,Internal,d6,Dr. Faisal Mehmood,Counsellor,Mon-Thu,2026-11-18,Wed,1:00 PM,Sleep problems,2026-11-18,0,Completed
+a123,s29,Laiba Khan,512329,SNS,Internal,d1,Dr. Ayesha Farooq,General Doctor,Mon-Fri,2026-11-18,Wed,11:00 AM,Stomach pain,2026-11-17,1,Completed
+a124,s23,Daniyal Baig,512323,NBS,Internal,d7,Dr. Rabia Anwar,Diet Expert,"Wed, Thu",2026-11-18,Wed,2:00 PM,Diet help,2026-11-16,2,Cancelled
+a125,s53,Ayesha Chaudhry,512353,SEECS,External,d8,Dr. Tahir Hussain,Eye Doctor,Thu,2026-11-19,Thu,2:00 PM,Eyes hurting,2026-11-17,2,Completed
+a126,s10,Sana Malik,512310,NBS,Internal,d4,Dr. Kamran Butt,Dentist,"Tue, Thu",2026-11-19,Thu,11:00 AM,Dental cleaning,2026-11-19,0,Completed
+a127,s14,Ayesha Qureshi,512314,NBS,Internal,d3,Dr. Sadia Rehman,Women's Doctor,"Mon, Thu",2026-11-19,Thu,3:00 PM,Period pain,2026-11-18,1,Completed
+a128,s58,Iqra Baig,512358,SEECS,External,d1,Dr. Ayesha Farooq,General Doctor,Mon-Fri,2026-11-19,Thu,9:30 AM,Headache,2026-11-18,1,Completed
+a129,s38,Hafsa Mirza,512338,SEECS,Internal,d3,Dr. Sadia Rehman,Women's Doctor,"Mon, Thu",2026-11-19,Thu,11:00 AM,Normal checkup,2026-11-12,7,Completed
+a130,s12,Areeba Sheikh,512312,SEECS,Internal,d6,Dr. Faisal Mehmood,Counsellor,Mon-Thu,2026-11-19,Thu,11:00 AM,Exam stress,2026-11-13,6,Completed
+a131,s53,Ayesha Chaudhry,512353,SEECS,External,d1,Dr. Ayesha Farooq,General Doctor,Mon-Fri,2026-11-19,Thu,10:30 AM,Flu,2026-11-16,3,Completed
+a132,s28,Omar Butt,512328,SADA,Internal,d1,Dr. Ayesha Farooq,General Doctor,Mon-Fri,2026-11-19,Thu,2:30 PM,Flu,2026-11-16,3,Cancelled
+a133,s2,Toufeeq Khan,512302,SEECS,Internal,d8,Dr. Tahir Hussain,Eye Doctor,Thu,2026-11-19,Thu,10:30 AM,Eyes hurting,2026-11-19,0,Completed
+a134,s50,Haris Baig,512350,SNS,External,d9,Dr. Hina Yousaf,General Doctor,"Tue, Fri",2026-11-20,Fri,10:30 AM,Headache,2026-11-18,2,Completed
+a135,s59,Daniyal Hussain,512359,NBS,Internal,d2,Dr. Imran Shah,General Doctor,"Mon, Wed, Fri",2026-11-20,Fri,11:00 AM,Headache,2026-11-20,0,Completed
+a136,s29,Laiba Khan,512329,SNS,Internal,d9,Dr. Hina Yousaf,General Doctor,"Tue, Fri",2026-11-20,Fri,9:00 AM,Sore throat,2026-11-15,5,Completed
+a137,s47,Laiba Chaudhry,512347,SEECS,External,d9,Dr. Hina Yousaf,General Doctor,"Tue, Fri",2026-11-20,Fri,11:30 AM,Cough,2026-11-14,6,Completed
+a138,s40,Hafsa Baig,512340,SCEE,Internal,d9,Dr. Hina Yousaf,General Doctor,"Tue, Fri",2026-11-20,Fri,11:00 AM,Sore throat,2026-11-17,3,Completed
+a139,s47,Laiba Chaudhry,512347,SEECS,External,d1,Dr. Ayesha Farooq,General Doctor,Mon-Fri,2026-11-20,Fri,9:30 AM,Fever,2026-11-17,3,Cancelled
+a140,s53,Ayesha Chaudhry,512353,SEECS,External,d1,Dr. Ayesha Farooq,General Doctor,Mon-Fri,2026-11-20,Fri,10:00 AM,Flu,2026-11-15,5,Completed
+a141,s18,Noor Malik,512318,NBS,Internal,d5,Dr. Nida Aslam,Skin Doctor,"Tue, Fri",2026-11-20,Fri,9:30 AM,Acne,2026-11-19,1,Completed
+a142,s38,Hafsa Mirza,512338,SEECS,Internal,d9,Dr. Hina Yousaf,General Doctor,"Tue, Fri",2026-11-20,Fri,10:00 AM,Fever,2026-11-17,3,Completed
+a143,s45,Haris Siddiqui,512345,NBS,External,d2,Dr. Imran Shah,General Doctor,"Mon, Wed, Fri",2026-11-20,Fri,10:00 AM,Fever,2026-11-13,7,Completed
+a144,s26,Mehwish Sheikh,512326,SEECS,Internal,d5,Dr. Nida Aslam,Skin Doctor,"Tue, Fri",2026-11-20,Fri,9:00 AM,Skin rash,2026-11-15,5,Completed
+a145,s56,Iqra Hussain,512356,SADA,External,d2,Dr. Imran Shah,General Doctor,"Mon, Wed, Fri",2026-11-20,Fri,2:30 PM,Sore throat,2026-11-18,2,Completed
+a146,s58,Iqra Baig,512358,SEECS,External,d1,Dr. Ayesha Farooq,General Doctor,Mon-Fri,2026-11-23,Mon,2:30 PM,Sore throat,2026-11-19,4,Completed
+a147,s53,Ayesha Chaudhry,512353,SEECS,External,d3,Dr. Sadia Rehman,Women's Doctor,"Mon, Thu",2026-11-23,Mon,1:00 PM,Period pain,2026-11-21,2,Completed
+a148,s16,Shahzaib Qureshi,512316,SMME,Internal,d3,Dr. Sadia Rehman,Women's Doctor,"Mon, Thu",2026-11-23,Mon,10:30 AM,Period pain,2026-11-21,2,Completed
+a149,s58,Iqra Baig,512358,SEECS,External,d1,Dr. Ayesha Farooq,General Doctor,Mon-Fri,2026-11-23,Mon,1:30 PM,Headache,2026-11-23,0,Completed
+a150,s10,Sana Malik,512310,NBS,Internal,d6,Dr. Faisal Mehmood,Counsellor,Mon-Thu,2026-11-23,Mon,1:30 PM,Exam stress,2026-11-19,4,Cancelled
+a151,s14,Ayesha Qureshi,512314,NBS,Internal,d2,Dr. Imran Shah,General Doctor,"Mon, Wed, Fri",2026-11-23,Mon,3:30 PM,Stomach pain,2026-11-22,1,Completed
+a152,s3,Usman Ghani,512303,SMME,Internal,d10,Dr. Omer Siddiqui,Bone Doctor,"Mon, Wed",2026-11-23,Mon,3:30 PM,Twisted ankle,2026-11-23,0,Completed
+a153,s47,Laiba Chaudhry,512347,SEECS,External,d1,Dr. Ayesha Farooq,General Doctor,Mon-Fri,2026-11-23,Mon,2:00 PM,Headache,2026-11-19,4,Cancelled
+a154,s33,Hassan Qureshi,512333,SEECS,Internal,d2,Dr. Imran Shah,General Doctor,"Mon, Wed, Fri",2026-11-23,Mon,11:30 AM,Fever,2026-11-20,3,Completed
+a155,s60,Mahnoor Sheikh,512360,S3H,Internal,d1,Dr. Ayesha Farooq,General Doctor,Mon-Fri,2026-11-23,Mon,1:00 PM,Sore throat,2026-11-21,2,Completed
+a156,s23,Daniyal Baig,512323,NBS,Internal,d1,Dr. Ayesha Farooq,General Doctor,Mon-Fri,2026-11-23,Mon,12:30 PM,Sore throat,2026-11-19,4,Completed
+a157,s21,Haris Raza,512321,SEECS,External,d6,Dr. Faisal Mehmood,Counsellor,Mon-Thu,2026-11-23,Mon,11:00 AM,Exam stress,2026-11-19,4,Completed
+a158,s58,Iqra Baig,512358,SEECS,External,d6,Dr. Faisal Mehmood,Counsellor,Mon-Thu,2026-11-23,Mon,9:30 AM,Anxiety,2026-11-23,0,Completed
+a159,s2,Toufeeq Khan,512302,SEECS,Internal,d2,Dr. Imran Shah,General Doctor,"Mon, Wed, Fri",2026-11-23,Mon,9:00 AM,Cough,2026-11-21,2,Completed
+a160,s56,Iqra Hussain,512356,SADA,External,d1,Dr. Ayesha Farooq,General Doctor,Mon-Fri,2026-11-23,Mon,12:00 PM,Fever,2026-11-23,0,Completed
+a161,s53,Ayesha Chaudhry,512353,SEECS,External,d3,Dr. Sadia Rehman,Women's Doctor,"Mon, Thu",2026-11-23,Mon,10:00 AM,Period pain,2026-11-20,3,Completed
+a162,s14,Ayesha Qureshi,512314,NBS,Internal,d2,Dr. Imran Shah,General Doctor,"Mon, Wed, Fri",2026-11-23,Mon,10:00 AM,Headache,2026-11-20,3,Cancelled
+a163,s60,Mahnoor Sheikh,512360,S3H,Internal,d6,Dr. Faisal Mehmood,Counsellor,Mon-Thu,2026-11-23,Mon,10:30 AM,Anxiety,2026-11-20,3,Completed
+a164,s14,Ayesha Qureshi,512314,NBS,Internal,d9,Dr. Hina Yousaf,General Doctor,"Tue, Fri",2026-11-24,Tue,2:00 PM,Fever,2026-11-23,1,Completed
+a165,s40,Hafsa Baig,512340,SCEE,Internal,d1,Dr. Ayesha Farooq,General Doctor,Mon-Fri,2026-11-24,Tue,1:00 PM,Normal checkup,2026-11-20,4,Completed
+a166,s43,Hafsa Malik,512343,SEECS,Internal,d1,Dr. Ayesha Farooq,General Doctor,Mon-Fri,2026-11-24,Tue,9:00 AM,Headache,2026-11-22,2,Completed
+a167,s56,Iqra Hussain,512356,SADA,External,d4,Dr. Kamran Butt,Dentist,"Tue, Thu",2026-11-24,Tue,1:00 PM,Tooth ache,2026-11-23,1,Completed
+a168,s40,Hafsa Baig,512340,SCEE,Internal,d5,Dr. Nida Aslam,Skin Doctor,"Tue, Fri",2026-11-24,Tue,10:30 AM,Acne,2026-11-21,3,Cancelled
+a169,s58,Iqra Baig,512358,SEECS,External,d1,Dr. Ayesha Farooq,General Doctor,Mon-Fri,2026-11-24,Tue,10:00 AM,Normal checkup,2026-11-24,0,Completed
+a170,s58,Iqra Baig,512358,SEECS,External,d4,Dr. Kamran Butt,Dentist,"Tue, Thu",2026-11-24,Tue,11:00 AM,Dental cleaning,2026-11-24,0,Completed
+a171,s47,Laiba Chaudhry,512347,SEECS,External,d5,Dr. Nida Aslam,Skin Doctor,"Tue, Fri",2026-11-24,Tue,10:00 AM,Skin rash,2026-11-24,0,Completed
+a172,s10,Sana Malik,512310,NBS,Internal,d4,Dr. Kamran Butt,Dentist,"Tue, Thu",2026-11-24,Tue,10:00 AM,Tooth ache,2026-11-19,5,Completed
+a173,s23,Daniyal Baig,512323,NBS,Internal,d4,Dr. Kamran Butt,Dentist,"Tue, Thu",2026-11-24,Tue,9:00 AM,Tooth ache,2026-11-22,2,Completed
+a174,s7,Zain Abbas,512307,SNS,External,d9,Dr. Hina Yousaf,General Doctor,"Tue, Fri",2026-11-24,Tue,2:30 PM,Cough,2026-11-24,0,Cancelled
+a175,s56,Iqra Hussain,512356,SADA,External,d6,Dr. Faisal Mehmood,Counsellor,Mon-Thu,2026-11-24,Tue,9:30 AM,Anxiety,2026-11-20,4,Completed
+a176,s26,Mehwish Sheikh,512326,SEECS,Internal,d9,Dr. Hina Yousaf,General Doctor,"Tue, Fri",2026-11-24,Tue,9:00 AM,Normal checkup,2026-11-23,1,Completed
+a177,s14,Ayesha Qureshi,512314,NBS,Internal,d5,Dr. Nida Aslam,Skin Doctor,"Tue, Fri",2026-11-24,Tue,1:30 PM,Acne,2026-11-22,2,Completed
+a178,s26,Mehwish Sheikh,512326,SEECS,Internal,d9,Dr. Hina Yousaf,General Doctor,"Tue, Fri",2026-11-24,Tue,10:30 AM,Stomach pain,2026-11-22,2,Completed
+a179,s42,Kashif Mirza,512342,SMME,Internal,d1,Dr. Ayesha Farooq,General Doctor,Mon-Fri,2026-11-25,Wed,2:00 PM,Flu,2026-11-24,1,Completed
+a180,s58,Iqra Baig,512358,SEECS,External,d2,Dr. Imran Shah,General Doctor,"Mon, Wed, Fri",2026-11-25,Wed,2:30 PM,Sore throat,2026-11-24,1,Completed
+a181,s31,Arslan Abbasi,512331,SCEE,External,d2,Dr. Imran Shah,General Doctor,"Mon, Wed, Fri",2026-11-25,Wed,11:30 AM,Sore throat,2026-11-23,2,Completed
+a182,s7,Zain Abbas,512307,SNS,External,d1,Dr. Ayesha Farooq,General Doctor,Mon-Fri,2026-11-25,Wed,10:30 AM,Flu,2026-11-25,0,Completed
+a183,s40,Hafsa Baig,512340,SCEE,Internal,d2,Dr. Imran Shah,General Doctor,"Mon, Wed, Fri",2026-11-25,Wed,10:00 AM,Normal checkup,2026-11-24,1,Completed
+a184,s47,Laiba Chaudhry,512347,SEECS,External,d10,Dr. Omer Siddiqui,Bone Doctor,"Mon, Wed",2026-11-25,Wed,12:00 PM,Back pain,2026-11-25,0,Completed
+a185,s47,Laiba Chaudhry,512347,SEECS,External,d1,Dr. Ayesha Farooq,General Doctor,Mon-Fri,2026-11-25,Wed,9:00 AM,Stomach pain,2026-11-25,0,Completed
+a186,s31,Arslan Abbasi,512331,SCEE,External,d7,Dr. Rabia Anwar,Diet Expert,"Wed, Thu",2026-11-25,Wed,11:00 AM,Diet help,2026-11-25,0,Completed
+a187,s38,Hafsa Mirza,512338,SEECS,Internal,d6,Dr. Faisal Mehmood,Counsellor,Mon-Thu,2026-11-25,Wed,11:00 AM,Sleep problems,2026-11-19,6,Completed
+a188,s42,Kashif Mirza,512342,SMME,Internal,d7,Dr. Rabia Anwar,Diet Expert,"Wed, Thu",2026-11-25,Wed,10:00 AM,Diet help,2026-11-20,5,Completed
+a189,s32,Saad Zaidi,512332,SCEE,Internal,d1,Dr. Ayesha Farooq,General Doctor,Mon-Fri,2026-11-25,Wed,1:30 PM,Cough,2026-11-18,7,Completed
+a190,s28,Omar Butt,512328,SADA,Internal,d2,Dr. Imran Shah,General Doctor,"Mon, Wed, Fri",2026-11-25,Wed,10:30 AM,Headache,2026-11-25,0,Completed
+a191,s21,Haris Raza,512321,SEECS,External,d7,Dr. Rabia Anwar,Diet Expert,"Wed, Thu",2026-11-25,Wed,10:30 AM,Diet help,2026-11-20,5,Cancelled
+a192,s47,Laiba Chaudhry,512347,SEECS,External,d6,Dr. Faisal Mehmood,Counsellor,Mon-Thu,2026-11-26,Thu,9:30 AM,Exam stress,2026-11-24,2,Cancelled
+a193,s14,Ayesha Qureshi,512314,NBS,Internal,d3,Dr. Sadia Rehman,Women's Doctor,"Mon, Thu",2026-11-26,Thu,11:30 AM,Period pain,2026-11-26,0,Completed
+a194,s58,Iqra Baig,512358,SEECS,External,d1,Dr. Ayesha Farooq,General Doctor,Mon-Fri,2026-11-26,Thu,9:30 AM,Cough,2026-11-22,4,Completed
+a195,s58,Iqra Baig,512358,SEECS,External,d1,Dr. Ayesha Farooq,General Doctor,Mon-Fri,2026-11-26,Thu,12:00 PM,Sore throat,2026-11-23,3,Completed
+a196,s38,Hafsa Mirza,512338,SEECS,Internal,d3,Dr. Sadia Rehman,Women's Doctor,"Mon, Thu",2026-11-26,Thu,9:00 AM,Period pain,2026-11-20,6,Cancelled
+a197,s58,Iqra Baig,512358,SEECS,External,d6,Dr. Faisal Mehmood,Counsellor,Mon-Thu,2026-11-26,Thu,10:30 AM,Anxiety,2026-11-26,0,Completed
+a198,s2,Toufeeq Khan,512302,SEECS,Internal,d7,Dr. Rabia Anwar,Diet Expert,"Wed, Thu",2026-11-26,Thu,9:30 AM,Diet help,2026-11-22,4,Cancelled
+a199,s40,Hafsa Baig,512340,SCEE,Internal,d4,Dr. Kamran Butt,Dentist,"Tue, Thu",2026-11-26,Thu,2:30 PM,Dental cleaning,2026-11-24,2,Cancelled
+a200,s14,Ayesha Qureshi,512314,NBS,Internal,d8,Dr. Tahir Hussain,Eye Doctor,Thu,2026-11-26,Thu,10:30 AM,Eyes hurting,2026-11-25,1,Completed
+a201,s47,Laiba Chaudhry,512347,SEECS,External,d1,Dr. Ayesha Farooq,General Doctor,Mon-Fri,2026-11-26,Thu,2:00 PM,Headache,2026-11-19,7,Completed
+a202,s53,Ayesha Chaudhry,512353,SEECS,External,d8,Dr. Tahir Hussain,Eye Doctor,Thu,2026-11-26,Thu,9:30 AM,Blurry vision,2026-11-24,2,Completed
+a203,s47,Laiba Chaudhry,512347,SEECS,External,d7,Dr. Rabia Anwar,Diet Expert,"Wed, Thu",2026-11-26,Thu,3:00 PM,Diet help,2026-11-24,2,Completed
+a204,s3,Usman Ghani,512303,SMME,Internal,d2,Dr. Imran Shah,General Doctor,"Mon, Wed, Fri",2026-11-27,Fri,9:30 AM,Headache,2026-11-25,2,Completed
+a205,s13,Ayesha Siddiqui,512313,NBS,External,d5,Dr. Nida Aslam,Skin Doctor,"Tue, Fri",2026-11-27,Fri,9:00 AM,Acne,2026-11-26,1,Completed
+a206,s58,Iqra Baig,512358,SEECS,External,d1,Dr. Ayesha Farooq,General Doctor,Mon-Fri,2026-11-27,Fri,11:30 AM,Stomach pain,2026-11-26,1,Cancelled
+a207,s14,Ayesha Qureshi,512314,NBS,Internal,d1,Dr. Ayesha Farooq,General Doctor,Mon-Fri,2026-11-27,Fri,9:00 AM,Stomach pain,2026-11-25,2,Completed
+a208,s14,Ayesha Qureshi,512314,NBS,Internal,d2,Dr. Imran Shah,General Doctor,"Mon, Wed, Fri",2026-11-27,Fri,12:00 PM,Headache,2026-11-25,2,Completed
+a209,s6,Hira Saleem,512306,SADA,External,d9,Dr. Hina Yousaf,General Doctor,"Tue, Fri",2026-11-27,Fri,10:30 AM,Normal checkup,2026-11-26,1,Completed
+a210,s21,Haris Raza,512321,SEECS,External,d2,Dr. Imran Shah,General Doctor,"Mon, Wed, Fri",2026-11-27,Fri,10:00 AM,Cough,2026-11-24,3,Completed
+a211,s14,Ayesha Qureshi,512314,NBS,Internal,d1,Dr. Ayesha Farooq,General Doctor,Mon-Fri,2026-11-27,Fri,1:00 PM,Flu,2026-11-21,6,Cancelled
+a212,s37,Arslan Sheikh,512337,SMME,External,d1,Dr. Ayesha Farooq,General Doctor,Mon-Fri,2026-11-27,Fri,11:00 AM,Fever,2026-11-25,2,Completed
+a213,s42,Kashif Mirza,512342,SMME,Internal,d2,Dr. Imran Shah,General Doctor,"Mon, Wed, Fri",2026-11-30,Mon,9:00 AM,Headache,2026-11-29,1,Completed
+a214,s31,Arslan Abbasi,512331,SCEE,External,d1,Dr. Ayesha Farooq,General Doctor,Mon-Fri,2026-11-30,Mon,3:30 PM,Headache,2026-11-28,2,Cancelled
+a215,s53,Ayesha Chaudhry,512353,SEECS,External,d6,Dr. Faisal Mehmood,Counsellor,Mon-Thu,2026-11-30,Mon,12:00 PM,Anxiety,2026-11-29,1,Completed
+a216,s60,Mahnoor Sheikh,512360,S3H,Internal,d3,Dr. Sadia Rehman,Women's Doctor,"Mon, Thu",2026-11-30,Mon,12:30 PM,Normal checkup,2026-11-29,1,Completed
+a217,s31,Arslan Abbasi,512331,SCEE,External,d2,Dr. Imran Shah,General Doctor,"Mon, Wed, Fri",2026-11-30,Mon,1:00 PM,Sore throat,2026-11-29,1,Completed
+a218,s45,Haris Siddiqui,512345,NBS,External,d1,Dr. Ayesha Farooq,General Doctor,Mon-Fri,2026-11-30,Mon,10:00 AM,Fever,2026-11-25,5,Completed
+a219,s12,Areeba Sheikh,512312,SEECS,Internal,d1,Dr. Ayesha Farooq,General Doctor,Mon-Fri,2026-11-30,Mon,3:00 PM,Normal checkup,2026-11-29,1,Completed
+a220,s53,Ayesha Chaudhry,512353,SEECS,External,d2,Dr. Imran Shah,General Doctor,"Mon, Wed, Fri",2026-11-30,Mon,2:00 PM,Cough,2026-11-30,0,Completed
+a221,s18,Noor Malik,512318,NBS,Internal,d2,Dr. Imran Shah,General Doctor,"Mon, Wed, Fri",2026-11-30,Mon,9:30 AM,Flu,2026-11-29,1,Completed
+a222,s3,Usman Ghani,512303,SMME,Internal,d2,Dr. Imran Shah,General Doctor,"Mon, Wed, Fri",2026-11-30,Mon,12:30 PM,Sore throat,2026-11-26,4,Completed
+a223,s56,Iqra Hussain,512356,SADA,External,d6,Dr. Faisal Mehmood,Counsellor,Mon-Thu,2026-11-30,Mon,11:00 AM,Sleep problems,2026-11-29,1,Completed
+a224,s26,Mehwish Sheikh,512326,SEECS,Internal,d1,Dr. Ayesha Farooq,General Doctor,Mon-Fri,2026-11-30,Mon,11:00 AM,Normal checkup,2026-11-27,3,Completed
+a225,s28,Omar Butt,512328,SADA,Internal,d1,Dr. Ayesha Farooq,General Doctor,Mon-Fri,2026-11-30,Mon,9:30 AM,Cough,2026-11-29,1,Completed
+a226,s58,Iqra Baig,512358,SEECS,External,d1,Dr. Ayesha Farooq,General Doctor,Mon-Fri,2026-11-30,Mon,1:00 PM,Sore throat,2026-11-27,3,Completed
+a227,s58,Iqra Baig,512358,SEECS,External,d10,Dr. Omer Siddiqui,Bone Doctor,"Mon, Wed",2026-11-30,Mon,12:00 PM,Twisted ankle,2026-11-25,5,Completed
+a228,s28,Omar Butt,512328,SADA,Internal,d2,Dr. Imran Shah,General Doctor,"Mon, Wed, Fri",2026-11-30,Mon,11:00 AM,Headache,2026-11-28,2,Completed
+a229,s60,Mahnoor Sheikh,512360,S3H,Internal,d9,Dr. Hina Yousaf,General Doctor,"Tue, Fri",2026-12-01,Tue,2:00 PM,Headache,2026-11-26,5,Completed
+a230,s17,Hafsa Sheikh,512317,SNS,External,d1,Dr. Ayesha Farooq,General Doctor,Mon-Fri,2026-12-01,Tue,11:00 AM,Normal checkup,2026-11-25,6,Cancelled
+a231,s14,Ayesha Qureshi,512314,NBS,Internal,d5,Dr. Nida Aslam,Skin Doctor,"Tue, Fri",2026-12-01,Tue,10:30 AM,Acne,2026-11-30,1,Cancelled
+a232,s56,Iqra Hussain,512356,SADA,External,d9,Dr. Hina Yousaf,General Doctor,"Tue, Fri",2026-12-01,Tue,11:00 AM,Fever,2026-11-30,1,Completed
+a233,s58,Iqra Baig,512358,SEECS,External,d9,Dr. Hina Yousaf,General Doctor,"Tue, Fri",2026-12-01,Tue,10:00 AM,Flu,2026-12-01,0,Completed
+a234,s53,Ayesha Chaudhry,512353,SEECS,External,d4,Dr. Kamran Butt,Dentist,"Tue, Thu",2026-12-01,Tue,10:00 AM,Dental cleaning,2026-11-30,1,Completed
+a235,s40,Hafsa Baig,512340,SCEE,Internal,d1,Dr. Ayesha Farooq,General Doctor,Mon-Fri,2026-12-01,Tue,9:00 AM,Normal checkup,2026-11-24,7,Cancelled
+a236,s56,Iqra Hussain,512356,SADA,External,d1,Dr. Ayesha Farooq,General Doctor,Mon-Fri,2026-12-01,Tue,11:30 AM,Normal checkup,2026-11-30,1,Completed
+a237,s58,Iqra Baig,512358,SEECS,External,d4,Dr. Kamran Butt,Dentist,"Tue, Thu",2026-12-01,Tue,11:00 AM,Tooth ache,2026-11-28,3,Completed
+a238,s31,Arslan Abbasi,512331,SCEE,External,d9,Dr. Hina Yousaf,General Doctor,"Tue, Fri",2026-12-01,Tue,9:30 AM,Fever,2026-11-30,1,Completed
+a239,s17,Hafsa Sheikh,512317,SNS,External,d10,Dr. Omer Siddiqui,Bone Doctor,"Mon, Wed",2026-12-02,Wed,1:30 PM,Twisted ankle,2026-12-01,1,Completed
+a240,s26,Mehwish Sheikh,512326,SEECS,Internal,d1,Dr. Ayesha Farooq,General Doctor,Mon-Fri,2026-12-02,Wed,3:00 PM,Stomach pain,2026-11-28,4,Completed
+a241,s47,Laiba Chaudhry,512347,SEECS,External,d1,Dr. Ayesha Farooq,General Doctor,Mon-Fri,2026-12-02,Wed,9:30 AM,Cough,2026-11-28,4,Cancelled
+a242,s56,Iqra Hussain,512356,SADA,External,d10,Dr. Omer Siddiqui,Bone Doctor,"Mon, Wed",2026-12-02,Wed,2:00 PM,Twisted ankle,2026-12-02,0,Completed
+a243,s53,Ayesha Chaudhry,512353,SEECS,External,d1,Dr. Ayesha Farooq,General Doctor,Mon-Fri,2026-12-02,Wed,12:00 PM,Cough,2026-12-02,0,Completed
+a244,s28,Omar Butt,512328,SADA,Internal,d10,Dr. Omer Siddiqui,Bone Doctor,"Mon, Wed",2026-12-02,Wed,1:00 PM,Twisted ankle,2026-11-30,2,Completed
+a245,s21,Haris Raza,512321,SEECS,External,d7,Dr. Rabia Anwar,Diet Expert,"Wed, Thu",2026-12-02,Wed,1:00 PM,Diet help,2026-12-02,0,Completed
+a246,s42,Kashif Mirza,512342,SMME,Internal,d2,Dr. Imran Shah,General Doctor,"Mon, Wed, Fri",2026-12-02,Wed,11:00 AM,Stomach pain,2026-12-01,1,Completed
+a247,s53,Ayesha Chaudhry,512353,SEECS,External,d10,Dr. Omer Siddiqui,Bone Doctor,"Mon, Wed",2026-12-02,Wed,10:00 AM,Twisted ankle,2026-11-30,2,Completed
+a248,s50,Haris Baig,512350,SNS,External,d6,Dr. Faisal Mehmood,Counsellor,Mon-Thu,2026-12-02,Wed,3:00 PM,Anxiety,2026-11-27,5,Completed
+a249,s28,Omar Butt,512328,SADA,Internal,d10,Dr. Omer Siddiqui,Bone Doctor,"Mon, Wed",2026-12-02,Wed,9:30 AM,Back pain,2026-12-01,1,Completed
+a250,s58,Iqra Baig,512358,SEECS,External,d2,Dr. Imran Shah,General Doctor,"Mon, Wed, Fri",2026-12-02,Wed,3:30 PM,Stomach pain,2026-12-01,1,Completed
+a251,s2,Toufeeq Khan,512302,SEECS,Internal,d4,Dr. Kamran Butt,Dentist,"Tue, Thu",2026-12-03,Thu,1:30 PM,Tooth ache,2026-11-30,3,Completed
+a252,s23,Daniyal Baig,512323,NBS,Internal,d3,Dr. Sadia Rehman,Women's Doctor,"Mon, Thu",2026-12-03,Thu,9:00 AM,Period pain,2026-11-28,5,Cancelled
+a253,s2,Toufeeq Khan,512302,SEECS,Internal,d3,Dr. Sadia Rehman,Women's Doctor,"Mon, Thu",2026-12-03,Thu,3:00 PM,Period pain,2026-12-02,1,Completed
+a254,s14,Ayesha Qureshi,512314,NBS,Internal,d6,Dr. Faisal Mehmood,Counsellor,Mon-Thu,2026-12-03,Thu,2:00 PM,Anxiety,2026-12-01,2,Completed
+a255,s2,Toufeeq Khan,512302,SEECS,Internal,d1,Dr. Ayesha Farooq,General Doctor,Mon-Fri,2026-12-03,Thu,10:00 AM,Sore throat,2026-11-30,3,Completed
+a256,s31,Arslan Abbasi,512331,SCEE,External,d6,Dr. Faisal Mehmood,Counsellor,Mon-Thu,2026-12-03,Thu,11:30 AM,Anxiety,2026-12-01,2,Completed
+a257,s56,Iqra Hussain,512356,SADA,External,d1,Dr. Ayesha Farooq,General Doctor,Mon-Fri,2026-12-03,Thu,2:00 PM,Fever,2026-12-01,2,Cancelled
+a258,s58,Iqra Baig,512358,SEECS,External,d8,Dr. Tahir Hussain,Eye Doctor,Thu,2026-12-03,Thu,2:30 PM,Eyes hurting,2026-12-02,1,Cancelled
+a259,s8,Maryam Javed,512308,S3H,External,d1,Dr. Ayesha Farooq,General Doctor,Mon-Fri,2026-12-03,Thu,9:30 AM,Sore throat,2026-11-26,7,Cancelled
+a260,s42,Kashif Mirza,512342,SMME,Internal,d1,Dr. Ayesha Farooq,General Doctor,Mon-Fri,2026-12-03,Thu,1:30 PM,Fever,2026-11-29,4,Completed
+a261,s28,Omar Butt,512328,SADA,Internal,d2,Dr. Imran Shah,General Doctor,"Mon, Wed, Fri",2026-12-04,Fri,12:30 PM,Flu,2026-12-02,2,Completed
+a262,s12,Areeba Sheikh,512312,SEECS,Internal,d9,Dr. Hina Yousaf,General Doctor,"Tue, Fri",2026-12-04,Fri,10:00 AM,Sore throat,2026-12-03,1,Completed
+a263,s56,Iqra Hussain,512356,SADA,External,d1,Dr. Ayesha Farooq,General Doctor,Mon-Fri,2026-12-04,Fri,12:30 PM,Stomach pain,2026-11-30,4,Completed
+a264,s21,Haris Raza,512321,SEECS,External,d1,Dr. Ayesha Farooq,General Doctor,Mon-Fri,2026-12-04,Fri,11:30 AM,Fever,2026-12-02,2,Completed
+a265,s10,Sana Malik,512310,NBS,Internal,d2,Dr. Imran Shah,General Doctor,"Mon, Wed, Fri",2026-12-04,Fri,12:00 PM,Sore throat,2026-12-01,3,Completed
+a266,s28,Omar Butt,512328,SADA,Internal,d1,Dr. Ayesha Farooq,General Doctor,Mon-Fri,2026-12-04,Fri,11:00 AM,Flu,2026-12-04,0,Completed
+a267,s15,Anum Abbasi,512315,SEECS,Internal,d2,Dr. Imran Shah,General Doctor,"Mon, Wed, Fri",2026-12-04,Fri,1:00 PM,Normal checkup,2026-12-02,2,Completed
+a268,s45,Haris Siddiqui,512345,NBS,External,d2,Dr. Imran Shah,General Doctor,"Mon, Wed, Fri",2026-12-04,Fri,11:00 AM,Normal checkup,2026-11-28,6,Completed
+a269,s31,Arslan Abbasi,512331,SCEE,External,d9,Dr. Hina Yousaf,General Doctor,"Tue, Fri",2026-12-04,Fri,11:00 AM,Stomach pain,2026-12-02,2,Completed
+a270,s1,Hamza Tariq,512301,SEECS,Internal,d1,Dr. Ayesha Farooq,General Doctor,Mon-Fri,2026-12-04,Fri,9:30 AM,Stomach pain,2026-12-02,2,Completed
+a271,s40,Hafsa Baig,512340,SCEE,Internal,d9,Dr. Hina Yousaf,General Doctor,"Tue, Fri",2026-12-04,Fri,9:00 AM,Stomach pain,2026-11-28,6,Cancelled
+a272,s47,Laiba Chaudhry,512347,SEECS,External,d5,Dr. Nida Aslam,Skin Doctor,"Tue, Fri",2026-12-04,Fri,10:30 AM,Skin rash,2026-12-03,1,Completed
+a273,s33,Hassan Qureshi,512333,SEECS,Internal,d1,Dr. Ayesha Farooq,General Doctor,Mon-Fri,2026-12-04,Fri,2:30 PM,Cough,2026-11-30,4,Completed
+a274,s16,Shahzaib Qureshi,512316,SMME,Internal,d1,Dr. Ayesha Farooq,General Doctor,Mon-Fri,2026-12-04,Fri,10:30 AM,Normal checkup,2026-12-03,1,Completed
+a275,s38,Hafsa Mirza,512338,SEECS,Internal,d9,Dr. Hina Yousaf,General Doctor,"Tue, Fri",2026-12-04,Fri,3:30 PM,Sore throat,2026-11-30,4,Completed
+a276,s28,Omar Butt,512328,SADA,Internal,d6,Dr. Faisal Mehmood,Counsellor,Mon-Thu,2026-12-07,Mon,10:30 AM,Sleep problems,2026-11-30,7,Completed
+a277,s17,Hafsa Sheikh,512317,SNS,External,d10,Dr. Omer Siddiqui,Bone Doctor,"Mon, Wed",2026-12-07,Mon,1:30 PM,Twisted ankle,2026-12-05,2,Completed
+a278,s28,Omar Butt,512328,SADA,Internal,d2,Dr. Imran Shah,General Doctor,"Mon, Wed, Fri",2026-12-07,Mon,12:00 PM,Sore throat,2026-12-04,3,Completed
+a279,s14,Ayesha Qureshi,512314,NBS,Internal,d1,Dr. Ayesha Farooq,General Doctor,Mon-Fri,2026-12-07,Mon,9:30 AM,Headache,2026-12-05,2,Completed
+a280,s2,Toufeeq Khan,512302,SEECS,Internal,d6,Dr. Faisal Mehmood,Counsellor,Mon-Thu,2026-12-07,Mon,11:30 AM,Anxiety,2026-12-06,1,Completed
+a281,s2,Toufeeq Khan,512302,SEECS,Internal,d3,Dr. Sadia Rehman,Women's Doctor,"Mon, Thu",2026-12-07,Mon,10:00 AM,Period pain,2026-12-05,2,Cancelled
+a282,s43,Hafsa Malik,512343,SEECS,Internal,d6,Dr. Faisal Mehmood,Counsellor,Mon-Thu,2026-12-07,Mon,9:30 AM,Exam stress,2026-12-05,2,Completed
+a283,s58,Iqra Baig,512358,SEECS,External,d1,Dr. Ayesha Farooq,General Doctor,Mon-Fri,2026-12-07,Mon,1:30 PM,Fever,2026-12-07,0,Completed
+a284,s43,Hafsa Malik,512343,SEECS,Internal,d3,Dr. Sadia Rehman,Women's Doctor,"Mon, Thu",2026-12-07,Mon,1:00 PM,Period pain,2026-12-01,6,Completed
+a285,s2,Toufeeq Khan,512302,SEECS,Internal,d4,Dr. Kamran Butt,Dentist,"Tue, Thu",2026-12-08,Tue,10:00 AM,Tooth ache,2026-12-05,3,Cancelled
+a286,s48,Zara Raza,512348,SMME,Internal,d9,Dr. Hina Yousaf,General Doctor,"Tue, Fri",2026-12-08,Tue,1:30 PM,Sore throat,2026-12-08,0,Completed
+a287,s28,Omar Butt,512328,SADA,Internal,d1,Dr. Ayesha Farooq,General Doctor,Mon-Fri,2026-12-08,Tue,11:00 AM,Fever,2026-12-04,4,Completed
+a288,s2,Toufeeq Khan,512302,SEECS,Internal,d1,Dr. Ayesha Farooq,General Doctor,Mon-Fri,2026-12-08,Tue,2:30 PM,Cough,2026-12-02,6,Completed
+a289,s60,Mahnoor Sheikh,512360,S3H,Internal,d1,Dr. Ayesha Farooq,General Doctor,Mon-Fri,2026-12-08,Tue,1:00 PM,Cough,2026-12-01,7,Completed
+a290,s44,Ali Abbasi,512344,SEECS,Internal,d1,Dr. Ayesha Farooq,General Doctor,Mon-Fri,2026-12-08,Tue,2:00 PM,Stomach pain,2026-12-06,2,Completed
+a291,s53,Ayesha Chaudhry,512353,SEECS,External,d5,Dr. Nida Aslam,Skin Doctor,"Tue, Fri",2026-12-08,Tue,9:30 AM,Acne,2026-12-05,3,Completed
+a292,s21,Haris Raza,512321,SEECS,External,d4,Dr. Kamran Butt,Dentist,"Tue, Thu",2026-12-08,Tue,11:30 AM,Tooth ache,2026-12-02,6,Completed
+a293,s52,Faizan Chaudhry,512352,SNS,Internal,d4,Dr. Kamran Butt,Dentist,"Tue, Thu",2026-12-08,Tue,3:00 PM,Tooth ache,2026-12-04,4,Completed
+a294,s45,Haris Siddiqui,512345,NBS,External,d9,Dr. Hina Yousaf,General Doctor,"Tue, Fri",2026-12-08,Tue,10:00 AM,Cough,2026-12-02,6,Cancelled
+a295,s11,Ayesha Abbasi,512311,S3H,External,d6,Dr. Faisal Mehmood,Counsellor,Mon-Thu,2026-12-08,Tue,3:30 PM,Sleep problems,2026-12-05,3,Completed
+a296,s23,Daniyal Baig,512323,NBS,Internal,d6,Dr. Faisal Mehmood,Counsellor,Mon-Thu,2026-12-09,Wed,10:30 AM,Exam stress,2026-12-05,4,Completed
+a297,s59,Daniyal Hussain,512359,NBS,Internal,d7,Dr. Rabia Anwar,Diet Expert,"Wed, Thu",2026-12-09,Wed,11:00 AM,Diet help,2026-12-06,3,Cancelled
+a298,s2,Toufeeq Khan,512302,SEECS,Internal,d1,Dr. Ayesha Farooq,General Doctor,Mon-Fri,2026-12-09,Wed,12:30 PM,Headache,2026-12-09,0,Completed
+a299,s19,Shahzaib Mirza,512319,SADA,Internal,d2,Dr. Imran Shah,General Doctor,"Mon, Wed, Fri",2026-12-09,Wed,11:30 AM,Sore throat,2026-12-09,0,Completed
+a300,s7,Zain Abbas,512307,SNS,External,d2,Dr. Imran Shah,General Doctor,"Mon, Wed, Fri",2026-12-09,Wed,12:00 PM,Sore throat,2026-12-08,1,Completed
+a301,s42,Kashif Mirza,512342,SMME,Internal,d1,Dr. Ayesha Farooq,General Doctor,Mon-Fri,2026-12-10,Thu,11:30 AM,Fever,2026-12-10,0,Booked
+a302,s7,Zain Abbas,512307,SNS,External,d1,Dr. Ayesha Farooq,General Doctor,Mon-Fri,2026-12-10,Thu,11:00 AM,Fever,2026-12-04,6,Cancelled
+a303,s20,Hafsa Chaudhry,512320,SADA,External,d4,Dr. Kamran Butt,Dentist,"Tue, Thu",2026-12-10,Thu,1:00 PM,Dental cleaning,2026-12-06,4,Booked
+a304,s2,Toufeeq Khan,512302,SEECS,Internal,d8,Dr. Tahir Hussain,Eye Doctor,Thu,2026-12-10,Thu,3:30 PM,Eyes hurting,2026-12-08,2,Cancelled
+a305,s21,Haris Raza,512321,SEECS,External,d3,Dr. Sadia Rehman,Women's Doctor,"Mon, Thu",2026-12-10,Thu,2:00 PM,Period pain,2026-12-08,2,Booked
+a306,s2,Toufeeq Khan,512302,SEECS,Internal,d3,Dr. Sadia Rehman,Women's Doctor,"Mon, Thu",2026-12-10,Thu,9:30 AM,Normal checkup,2026-12-09,1,Booked
+a307,s16,Shahzaib Qureshi,512316,SMME,Internal,d3,Dr. Sadia Rehman,Women's Doctor,"Mon, Thu",2026-12-10,Thu,3:00 PM,Normal checkup,2026-12-08,2,Booked
+a308,s56,Iqra Hussain,512356,SADA,External,d3,Dr. Sadia Rehman,Women's Doctor,"Mon, Thu",2026-12-10,Thu,10:00 AM,Normal checkup,2026-12-08,2,Booked
+a309,s2,Toufeeq Khan,512302,SEECS,Internal,d1,Dr. Ayesha Farooq,General Doctor,Mon-Fri,2026-12-10,Thu,10:30 AM,Sore throat,2026-12-09,1,Booked
+a310,s23,Daniyal Baig,512323,NBS,Internal,d5,Dr. Nida Aslam,Skin Doctor,"Tue, Fri",2026-12-11,Fri,10:00 AM,Skin rash,2026-12-08,3,Booked
+a311,s40,Hafsa Baig,512340,SCEE,Internal,d2,Dr. Imran Shah,General Doctor,"Mon, Wed, Fri",2026-12-11,Fri,2:00 PM,Sore throat,2026-12-10,1,Booked
+a312,s33,Hassan Qureshi,512333,SEECS,Internal,d2,Dr. Imran Shah,General Doctor,"Mon, Wed, Fri",2026-12-11,Fri,9:00 AM,Headache,2026-12-10,1,Booked
+a313,s58,Iqra Baig,512358,SEECS,External,d1,Dr. Ayesha Farooq,General Doctor,Mon-Fri,2026-12-11,Fri,1:30 PM,Fever,2026-12-09,2,Booked
+a314,s23,Daniyal Baig,512323,NBS,Internal,d5,Dr. Nida Aslam,Skin Doctor,"Tue, Fri",2026-12-11,Fri,3:30 PM,Acne,2026-12-09,2,Booked
+a315,s1,Hamza Tariq,512301,SEECS,Internal,d1,Dr. Ayesha Farooq,General Doctor,Mon-Fri,2026-12-11,Fri,12:00 PM,Cough,2026-12-05,6,Booked
+a316,s16,Shahzaib Qureshi,512316,SMME,Internal,d1,Dr. Ayesha Farooq,General Doctor,Mon-Fri,2026-12-11,Fri,9:30 AM,Sore throat,2026-12-11,0,Booked
+a317,s25,Kashif Butt,512325,SEECS,External,d1,Dr. Ayesha Farooq,General Doctor,Mon-Fri,2026-12-11,Fri,10:30 AM,Cough,2026-12-10,1,Booked
+a318,s14,Ayesha Qureshi,512314,NBS,Internal,d1,Dr. Ayesha Farooq,General Doctor,Mon-Fri,2026-12-11,Fri,9:00 AM,Sore throat,2026-12-04,7,Booked
+a319,s21,Haris Raza,512321,SEECS,External,d2,Dr. Imran Shah,General Doctor,"Mon, Wed, Fri",2026-12-11,Fri,11:30 AM,Normal checkup,2026-12-07,4,Booked
